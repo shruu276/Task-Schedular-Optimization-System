@@ -1,0 +1,22 @@
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Databases
+sched.db
+*.db-journal
+
+# React Node modules & builds
+frontend/node_modules/
+frontend/dist/
+frontend/.cache/
+frontend/yarn-error.log
+frontend/npm-debug.log
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
